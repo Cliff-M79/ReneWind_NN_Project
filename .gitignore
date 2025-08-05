@@ -1,0 +1,29 @@
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Logs and reports
+*.log
+*.csv
+*.xlsx
+
+# Models
+*.h5
+*.pkl
+*.pt
+*.onnx
+
+# OS
+.DS_Store
+Thumbs.db
